@@ -1,0 +1,31 @@
+file,locality,condition,language,ground_truth_transcript,ground_truth_locality_canonical
+01_koramangala_quiet_hinglish.wav,Koramangala,quiet,hinglish,"Ha me Kormangla me rhta hu",Koramangala
+02_indiranagar_noisy_hinglish.wav,Indiranagar,noisy,hinglish,"Indiranagar mere ghar se 100 feet ki duri pr h",Indiranagar
+03_whitefield_phone_hinglish.wav,Whitefield,phone,hinglish,"Whitefield me mere dost rhte h",Whitefield
+04_electronic-city_quiet_hindi.wav,Electronic City,quiet,hindi,"Me Electronic city me kaam krta hu",Electronic City
+05_marathahalli_rushed_hinglish.wav,Marathahalli,rushed,hinglish,"Marathhali signal pr milte h",Marathahalli
+06_jayanagar_noisy_kannada.wav,Jayanagar,noisy,kannada,"Naanu Jayanagar alli iddini.",Jayanagar
+07_rajajinagar_quiet_hinglish.wav,Rajajinagar,quiet,hinglish,"Rajajinagar second stage mein rehte hain hum.",Rajajinagar
+08_hebbal_phone_hindi.wav,Hebbal,phone,hindi,"Hebbal mere yaha se 500meter dur h",Hebbal
+09_yelahanka_whisper_hinglish.wav,Yelahanka,whisper,hinglish,"Yelahanka new town mein hai mera flat.",Yelahanka
+10_banashankari_quiet_kannada.wav,Banashankari,quiet,kannada,"Naanu Banashankari alli iddini.",Banashankari
+11_hsr-layout_noisy_hinglish.wav,HSR Layout,noisy,hinglish,"HSR Layout sector 2 mein PG hai mera.",HSR Layout
+12_btm-layout_phone_hinglish.wav,BTM Layout,phone,hinglish,"BTM Layout second stage, Silk Road ke paas.",BTM Layout
+13_majestic_rushed_hindi.wav,Majestic,rushed,hindi,"Main Majestic bus stand se aa raha hoon.",Majestic
+14_silk-board_noisy_hinglish.wav,Silk Board,noisy,hinglish,"Silk Board Junction.. Silk Board junction mein hamesha jam rehta hai.",Silk Board
+15_bellandur_quiet_hinglish.wav,Bellandur,quiet,hinglish,"Bellandur lake ke paas mera office hai.",Bellandur
+16_sarjapur_phone_hindi.wav,Sarjapur,phone,hindi,"Sarjapur Road pr..Main Sarjapur road par rehta hoon.",Sarjapur
+17_bommanahalli_quiet_kannada.wav,Bommanahalli,quiet,kannada,"Naanu Bommanahalli alli iddini.",Bommanahalli
+18_kr-puram_noisy_hinglish.wav,KR Puram,noisy,hinglish,"KR Puram railway station ke paas hi rehte hain.",KR Puram
+19_peenya_quiet_hindi.wav,Peenya,quiet,hindi,"Main Pee.. Main Peenya mein rehta hoon.",Peenya
+20_yeshwanthpur_phone_hinglish.wav,Yeshwanthpur,phone,hinglish,"Yeshwanthpur railway station se train pakdi thi.",Yeshwanthpur
+21_byatarayanapura_quiet_hinglish.wav,Byatarayanapura,quiet,hinglish,"Byatarayanapura mein hi rehta hai mera dost",Byatarayanapura
+22_kadugondanahalli_noisy_hindi.wav,Kadugondanahalli,noisy,hindi,"Kadugondanahalli mein rehti hai meri dost.",Kadugondanahalli
+23_hesaraghatta_quiet_kannada.wav,Hesaraghatta,quiet,hinglish,"Main Hesaraghatta ke paas rehta hoon.",Hesaraghatta
+24_chikkabanavara_phone_hinglish.wav,Chikkabanavara,phone,hinglish,"Chikkabanavara railway station ke paas utar jaana.",Chikkabanavara
+25_rajarajeshwarinagar_whisper_hinglish.wav,Rajarajeshwarinagar,whisper,hinglish,"Rajarajeshwarinagar mein flat liya hai.",Rajarajeshwarinagar
+26_kothanur-dinne_noisy_hindi.wav,Kothanur Dinne,noisy,hindi,"Main Kothanur Dinne mein rehti hoon.",Kothanur Dinne
+27_thanisandra_rushed_hinglish.wav,Thanisandra,rushed,hinglish,"Thanisandra main road pe traffic bahut hota hai.",Thanisandra
+28_doddanekundi_phone_hinglish.wav,Doddanekundi,phone,hinglish,"Doddanekundi ii...Doddanekundi industrial area mein company hai.",Doddanekundi
+29_kengeri-upanagara_noisy_hindi.wav,Kengeri Upanagara,noisy,hindi,"Main Kengeri Upanagara mein rehta hoon.",Kengeri Upanagara
+30_thalaghattapura_quiet_hinglish.wav,Thalaghattapura,quiet,hinglish,"Thalaghattapura Thalaghattapura railway station khul gya h",Thalaghattapura

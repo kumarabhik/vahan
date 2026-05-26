@@ -1,0 +1,91 @@
+model,file,locality,condition,language,canonical_locality,hypothesis,latency_ms,error,has_error,hit,fuzzy_hit,phonetic_hit
+deepgram_nova_2,01_koramangala_quiet_hinglish.wav,Koramangala,quiet,hinglish,Koramangala,,2258.0684999993537,,False,False,False,False
+deepgram_nova_2,02_indiranagar_noisy_hinglish.wav,Indiranagar,noisy,hinglish,Indiranagar,,3496.2823999812827,,False,False,False,False
+deepgram_nova_2,03_whitefield_phone_hinglish.wav,Whitefield,phone,hinglish,Whitefield,White field में मेरे दोस्त रहते हैं.,2796.8196000147145,,False,False,False,False
+deepgram_nova_2,04_electronic-city_quiet_hindi.wav,Electronic City,quiet,hindi,Electronic City,,3491.6722000052687,,False,False,False,False
+deepgram_nova_2,05_marathahalli_rushed_hinglish.wav,Marathahalli,rushed,hinglish,Marathahalli,बारथली signal पर गिरते हैं.,2283.610500016948,,False,False,False,False
+deepgram_nova_2,06_jayanagar_noisy_kannada.wav,Jayanagar,noisy,kannada,Jayanagar,Nanul Jayanagar Ali Edini.,2048.3633000112604,,False,True,True,True
+deepgram_nova_2,07_rajajinagar_quiet_hinglish.wav,Rajajinagar,quiet,hinglish,Rajajinagar,राजाजी नगर second stage में रहते हैं आप.,2910.151399992173,,False,False,False,False
+deepgram_nova_2,08_hebbal_phone_hindi.wav,Hebbal,phone,hindi,Hebbal,एक बल मेरे यहां से पांच सौ meter दूर है.,4720.44740000274,,False,False,False,False
+deepgram_nova_2,09_yelahanka_whisper_hinglish.wav,Yelahanka,whisper,hinglish,Yelahanka,Flat.,2073.489200003678,,False,False,False,False
+deepgram_nova_2,10_banashankari_quiet_kannada.wav,Banashankari,quiet,kannada,Banashankari,नानू बना शंकरी अली,2716.3027000206057,,False,False,False,False
+deepgram_nova_2,11_hsr-layout_noisy_hinglish.wav,HSR Layout,noisy,hinglish,HSR Layout,,4967.799300007755,,False,False,False,False
+deepgram_nova_2,12_btm-layout_phone_hinglish.wav,BTM Layout,phone,hinglish,BTM Layout,"BTM layout 2nd Stage Silk Road, KeePass.",2362.1376999944914,,False,True,True,True
+deepgram_nova_2,13_majestic_rushed_hindi.wav,Majestic,rushed,hindi,Majestic,,2136.249199975282,,False,False,False,False
+deepgram_nova_2,14_silk-board_noisy_hinglish.wav,Silk Board,noisy,hinglish,Silk Board,सिल्क road जंक्शन सिल्क road जंक्शन में हमेशा जाप रहता है.,2335.181800008286,,False,False,False,False
+deepgram_nova_2,15_bellandur_quiet_hinglish.wav,Bellandur,quiet,hinglish,Bellandur,,3636.971200001426,,False,False,False,False
+deepgram_nova_2,16_sarjapur_phone_hindi.wav,Sarjapur,phone,hindi,Sarjapur,"मैं सरजा को road पर, मैं सरजा को road पर रहता हूं.",2256.3017000211403,,False,False,False,False
+deepgram_nova_2,17_bommanahalli_quiet_kannada.wav,Bommanahalli,quiet,kannada,Bommanahalli,,2214.141800010111,,False,False,False,False
+deepgram_nova_2,18_kr-puram_noisy_hinglish.wav,KR Puram,noisy,hinglish,KR Puram,केआर पुरम railway station के पास ही रहते हैं.,2780.394700006582,,False,False,False,True
+deepgram_nova_2,19_peenya_quiet_hindi.wav,Peenya,quiet,hindi,Peenya,Με πειν μια μοιραία.,3437.3023999796715,,False,False,False,False
+deepgram_nova_2,20_yeshwanthpur_phone_hinglish.wav,Yeshwanthpur,phone,hinglish,Yeshwanthpur,,3167.7434000012,,False,False,False,False
+deepgram_nova_2,21_byatarayanapura_quiet_hinglish.wav,Byatarayanapura,quiet,hinglish,Byatarayanapura,,2968.053600023268,,False,False,False,False
+deepgram_nova_2,22_kadugondanahalli_noisy_hindi.wav,Kadugondanahalli,noisy,hindi,Kadugondanahalli,,2181.233000010252,,False,False,False,False
+deepgram_nova_2,23_hesaraghatta_quiet_kannada.wav,Hesaraghatta,quiet,kannada,Hesaraghatta,मैं हिसारा घटा के पास रहता हूं.,2322.3930000094697,,False,False,False,False
+deepgram_nova_2,24_chikkabanavara_phone_hinglish.wav,Chikkabanavara,phone,hinglish,Chikkabanavara,चिका बरा railway station के पास उतर जाना.,3846.500000014202,,False,False,False,False
+deepgram_nova_2,25_rajarajeshwarinagar_whisper_hinglish.wav,Rajarajeshwarinagar,whisper,hinglish,Rajarajeshwarinagar,राजा राजेश्वरी नगर में flat लिया है.,2318.9620999910403,,False,False,False,False
+deepgram_nova_2,26_kothanur-dinne_noisy_hindi.wav,Kothanur Dinne,noisy,hindi,Kothanur Dinne,मैं कोता नूर दिन में रहती हूं.,4987.899200001266,,False,False,False,False
+deepgram_nova_2,27_thanisandra_rushed_hinglish.wav,Thanisandra,rushed,hinglish,Thanisandra,,3307.575899991207,,False,False,False,False
+deepgram_nova_2,28_doddanekundi_phone_hinglish.wav,Doddanekundi,phone,hinglish,Doddanekundi,Industrial area company,2414.457299979404,,False,False,False,False
+deepgram_nova_2,29_kengeri-upanagara_noisy_hindi.wav,Kengeri Upanagara,noisy,hindi,Kengeri Upanagara,"मैं Kengari, उपनगरा में रहता हूं.",2202.554500021506,,False,False,True,True
+deepgram_nova_2,30_thalaghattapura_quiet_hinglish.wav,Thalaghattapura,quiet,hinglish,Thalaghattapura,हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला हला railway station हला हला ह,2274.1721000056714,,False,False,False,False
+hf_whisper_large_v3,01_koramangala_quiet_hinglish.wav,Koramangala,quiet,hinglish,Koramangala,"हाँ, मैं कोरमंग्रा में रहता हूँ.",3550.6484000070486,,False,False,False,False
+hf_whisper_large_v3,02_indiranagar_noisy_hinglish.wav,Indiranagar,noisy,hinglish,Indiranagar,इंदिरा नगर मेरे घर से सौ फीड के दूरी पर है।,2512.365000002319,,False,False,False,False
+hf_whisper_large_v3,03_whitefield_phone_hinglish.wav,Whitefield,phone,hinglish,Whitefield,वाइट फील्ड में मेरे दोस्त रहते हैं,2344.005200022366,,False,False,False,False
+hf_whisper_large_v3,04_electronic-city_quiet_hindi.wav,Electronic City,quiet,hindi,Electronic City,मैं एलेट्रोनिक सिटी में काम करता हूँ,2338.2675999891944,,False,False,False,False
+hf_whisper_large_v3,05_marathahalli_rushed_hinglish.wav,Marathahalli,rushed,hinglish,Marathahalli,मारा थल्ली सिग्नल पर मिलते हैं,2197.718099982012,,False,False,False,False
+hf_whisper_large_v3,06_jayanagar_noisy_kannada.wav,Jayanagar,noisy,kannada,Jayanagar,नानों जैनगर आली इडिनी,2109.612800006289,,False,False,False,True
+hf_whisper_large_v3,07_rajajinagar_quiet_hinglish.wav,Rajajinagar,quiet,hinglish,Rajajinagar,राजाजी नगर सकेंड स्टेज में रहते हैं,2465.83980001742,,False,False,False,False
+hf_whisper_large_v3,08_hebbal_phone_hindi.wav,Hebbal,phone,hindi,Hebbal,हेबल मेरे यहाँ से 500 मीटर दूर है।,2064.3024000164587,,False,False,True,True
+hf_whisper_large_v3,09_yelahanka_whisper_hinglish.wav,Yelahanka,whisper,hinglish,Yelahanka,केलाहंका न्यूफ टाउन में है मेरा फ्लैट।,2468.6840000213124,,False,False,True,False
+hf_whisper_large_v3,10_banashankari_quiet_kannada.wav,Banashankari,quiet,kannada,Banashankari,नानु बना ਸੰकृ ਹੀ ਅਲੀ ਇਡਿਨੀ।,2613.3841999981087,,False,False,False,False
+hf_whisper_large_v3,11_hsr-layout_noisy_hinglish.wav,HSR Layout,noisy,hinglish,HSR Layout,इस लेयाओट सेक्टर 2 में PG है मेरा,2143.0799000081606,,False,False,False,False
+hf_whisper_large_v3,12_btm-layout_phone_hinglish.wav,BTM Layout,phone,hinglish,BTM Layout,BTM Layout Second Stage Silk Road के पास,1905.0756999931764,,False,True,True,True
+hf_whisper_large_v3,13_majestic_rushed_hindi.wav,Majestic,rushed,hindi,Majestic,मैं मैजिस्टिक बस्तैंड से आ रहा हूँ,2366.1006999900565,,False,False,False,True
+hf_whisper_large_v3,14_silk-board_noisy_hinglish.wav,Silk Board,noisy,hinglish,Silk Board,"Silk boat junction, Silk boat junction में हमेशा जाम रहता है।",2277.243200020166,,False,False,True,False
+hf_whisper_large_v3,15_bellandur_quiet_hinglish.wav,Bellandur,quiet,hinglish,Bellandur,बिलंदूर लेक के पास मेरा ओफिस है।,2325.20999998087,,False,False,False,False
+hf_whisper_large_v3,16_sarjapur_phone_hindi.wav,Sarjapur,phone,hindi,Sarjapur,मैं सर्जापूर रोड पर रहता हूँ,2313.0863000114914,,False,True,True,True
+hf_whisper_large_v3,17_bommanahalli_quiet_kannada.wav,Bommanahalli,quiet,kannada,Bommanahalli,නැන් මොම්තින් අලු අලු නැටින්,2680.038999998942,,False,False,False,False
+hf_whisper_large_v3,18_kr-puram_noisy_hinglish.wav,KR Puram,noisy,hinglish,KR Puram,के यार पूरम रेल्वे स्टेशन के पास ही रहते हैं,2649.5035999978427,,False,False,False,False
+hf_whisper_large_v3,19_peenya_quiet_hindi.wav,Peenya,quiet,hindi,Peenya,मैं पीन्या में रहता हूँ,2042.9069999954663,,False,False,True,True
+hf_whisper_large_v3,20_yeshwanthpur_phone_hinglish.wav,Yeshwanthpur,phone,hinglish,Yeshwanthpur,यश्वन्तपूर रेल्वे स्टेशन से रेंड पपड़ी थी।,2819.307900004788,,False,False,False,False
+hf_whisper_large_v3,21_byatarayanapura_quiet_hinglish.wav,Byatarayanapura,quiet,hinglish,Byatarayanapura,द्यातरायन पुरा में ही रहता है मेरा दोस्तों,2325.6492000073195,,False,False,False,False
+hf_whisper_large_v3,22_kadugondanahalli_noisy_hindi.wav,Kadugondanahalli,noisy,hindi,Kadugondanahalli,काडू गोंडा ना हली में रहती है मेरी दोस्त।,2519.0829999919515,,False,False,False,False
+hf_whisper_large_v3,23_hesaraghatta_quiet_kannada.wav,Hesaraghatta,quiet,kannada,Hesaraghatta,मैं हिसारा घटा के पास रहता हूँ,2367.659699986689,,False,False,False,False
+hf_whisper_large_v3,24_chikkabanavara_phone_hinglish.wav,Chikkabanavara,phone,hinglish,Chikkabanavara,चिका बना वारा रेल्वे स्टीशन के पास उतर जाना।,2747.246799990535,,False,False,False,False
+hf_whisper_large_v3,25_rajarajeshwarinagar_whisper_hinglish.wav,Rajarajeshwarinagar,whisper,hinglish,Rajarajeshwarinagar,राजा राजिश्वरी नगर में फ्लाट लिया है।,2459.2735999904107,,False,False,False,False
+hf_whisper_large_v3,26_kothanur-dinne_noisy_hindi.wav,Kothanur Dinne,noisy,hindi,Kothanur Dinne,मैं कोटानूर दिने में रहती हूँ,2255.3297000122257,,False,False,False,True
+hf_whisper_large_v3,27_thanisandra_rushed_hinglish.wav,Thanisandra,rushed,hinglish,Thanisandra,थर्नी सांड्रा में रोड पे ट्राफिक बहुत होता है।,2661.5488000097685,,False,False,False,False
+hf_whisper_large_v3,28_doddanekundi_phone_hinglish.wav,Doddanekundi,phone,hinglish,Doddanekundi,दोधाने कुंडी इंडॉस्टरल एरिया में कंपनी है।,2325.9350000007544,,False,False,False,False
+hf_whisper_large_v3,29_kengeri-upanagara_noisy_hindi.wav,Kengeri Upanagara,noisy,hindi,Kengeri Upanagara,मैं केन्गेरी उपनागरा में रहता हूँ,2462.900999991689,,False,True,True,True
+hf_whisper_large_v3,30_thalaghattapura_quiet_hinglish.wav,Thalaghattapura,quiet,hinglish,Thalaghattapura,ठाला घटापुरा रेलवे स्टेशन खुल गया है।,2672.3054999893066,,False,False,False,False
+whisper_large_v3,01_koramangala_quiet_hinglish.wav,Koramangala,quiet,hinglish,Koramangala,"हाँ, मैं कोरमंग्रा में रहता हूँ.",34673.666899994714,,False,False,False,False
+whisper_large_v3,02_indiranagar_noisy_hinglish.wav,Indiranagar,noisy,hinglish,Indiranagar,इंदिरा नगर मेरे घर से 100 फीड के दूरी पर है,38989.57629999495,,False,False,False,False
+whisper_large_v3,03_whitefield_phone_hinglish.wav,Whitefield,phone,hinglish,Whitefield,वाइट फील्ड में मेरे दोस्त रहते हैं,35076.97620001272,,False,False,False,False
+whisper_large_v3,04_electronic-city_quiet_hindi.wav,Electronic City,quiet,hindi,Electronic City,मैं electronic city में काम करता हूँ,37662.02519999933,,False,True,True,True
+whisper_large_v3,05_marathahalli_rushed_hinglish.wav,Marathahalli,rushed,hinglish,Marathahalli,मारा थल्ली सिग्नल पर मिलते हैं,44506.95849998738,,False,False,False,False
+whisper_large_v3,06_jayanagar_noisy_kannada.wav,Jayanagar,noisy,kannada,Jayanagar,नानों जैनगर आली इडिनी,44855.96230000374,,False,False,False,True
+whisper_large_v3,07_rajajinagar_quiet_hinglish.wav,Rajajinagar,quiet,hinglish,Rajajinagar,तो राजाजी नगर सकेंड स्टेज में रहते हैं,44440.126699977554,,False,False,False,False
+whisper_large_v3,08_hebbal_phone_hindi.wav,Hebbal,phone,hindi,Hebbal,हेबल मेरे यहाँ से 500 मीटर दूर है,34493.41160000768,,False,False,True,True
+whisper_large_v3,09_yelahanka_whisper_hinglish.wav,Yelahanka,whisper,hinglish,Yelahanka,केला हंका न्यूफ टाउन में है मेरा फ्लैट,38034.21240000171,,False,False,False,False
+whisper_large_v3,10_banashankari_quiet_kannada.wav,Banashankari,quiet,kannada,Banashankari,ਨਾਨੁ ਬਨਾ ਸ਼ਂਕਰੀ ਅਲੀ ਇਡਿਨੀ,33428.58520001755,,False,False,False,False
+whisper_large_v3,11_hsr-layout_noisy_hinglish.wav,HSR Layout,noisy,hinglish,HSR Layout,सार लेयाओट सेक्टर 2 में PG है मेरा,30703.72970000608,,False,False,False,True
+whisper_large_v3,12_btm-layout_phone_hinglish.wav,BTM Layout,phone,hinglish,BTM Layout,बीटीम लेयाओट सेकंड स्टेज सिल्क रोड के पास,31465.489600028377,,False,False,False,True
+whisper_large_v3,13_majestic_rushed_hindi.wav,Majestic,rushed,hindi,Majestic,मैं मैजिस्टिक वर्स्टेंड से आ रहा हूँ,32985.545700008515,,False,False,False,True
+whisper_large_v3,14_silk-board_noisy_hinglish.wav,Silk Board,noisy,hinglish,Silk Board,सिल्क बोर्ड जंक्षन सिल्क बोर्ड जंक्षन में हमेशा जाम रहता है,43558.9274999802,,False,False,False,True
+whisper_large_v3,15_bellandur_quiet_hinglish.wav,Bellandur,quiet,hinglish,Bellandur,बिलंदूर लेक के पास मेरा आफिस है,34988.164599984884,,False,False,False,False
+whisper_large_v3,16_sarjapur_phone_hindi.wav,Sarjapur,phone,hindi,Sarjapur,मैं सर्जापूर रोड पर रहता हूँ,34681.10869999509,,False,True,True,True
+whisper_large_v3,17_bommanahalli_quiet_kannada.wav,Bommanahalli,quiet,kannada,Bommanahalli,වන් මින්නයෙන් අපි එය කුඩින් අවශ්‍ය හැටින් අපි ස්යලින්.,548918.0554000195,,False,False,False,False
+whisper_large_v3,18_kr-puram_noisy_hinglish.wav,KR Puram,noisy,hinglish,KR Puram,के आर पूरम रेलवे स्टेशन के पास ही रहते हैं,143015.82480000798,,False,False,False,False
+whisper_large_v3,19_peenya_quiet_hindi.wav,Peenya,quiet,hindi,Peenya,मैं पीन्या में रहता हूँ,92884.59420000436,,False,False,True,True
+whisper_large_v3,20_yeshwanthpur_phone_hinglish.wav,Yeshwanthpur,phone,hinglish,Yeshwanthpur,यश्वन्तपूर रेल्वे स्टेशन से रेंड पपड़ी थी,114578.16109998384,,False,False,False,False
+whisper_large_v3,21_byatarayanapura_quiet_hinglish.wav,Byatarayanapura,quiet,hinglish,Byatarayanapura,द्यातरायन पुरा मेंगी रहता है मेरा दोस्त,86365.9869999974,,False,False,False,False
+whisper_large_v3,22_kadugondanahalli_noisy_hindi.wav,Kadugondanahalli,noisy,hindi,Kadugondanahalli,काडू गोंडा ना हली में रहती है मेरी दोस्त।,120165.76509998411,,False,False,False,False
+whisper_large_v3,23_hesaraghatta_quiet_kannada.wav,Hesaraghatta,quiet,kannada,Hesaraghatta,मैं हिसार घटा के पास रहता हूँ,105832.96830000472,,False,False,False,False
+whisper_large_v3,24_chikkabanavara_phone_hinglish.wav,Chikkabanavara,phone,hinglish,Chikkabanavara,चिका बनावारा रेल्वे स्टीशन के पास उतर जाना।,89158.6193999974,,False,False,False,False
+whisper_large_v3,25_rajarajeshwarinagar_whisper_hinglish.wav,Rajarajeshwarinagar,whisper,hinglish,Rajarajeshwarinagar,राजा राजिश्वरी नगर में फ्लाट लिया है,67928.52700001094,,False,False,False,False
+whisper_large_v3,26_kothanur-dinne_noisy_hindi.wav,Kothanur Dinne,noisy,hindi,Kothanur Dinne,मैं कोटानूर दिने में रहती हूँ,63012.72359999712,,False,False,False,True
+whisper_large_v3,27_thanisandra_rushed_hinglish.wav,Thanisandra,rushed,hinglish,Thanisandra,थानी सांड्रा में रोड पे ट्राफिक बहुत होता है,71196.47510000505,,False,False,False,False
+whisper_large_v3,28_doddanekundi_phone_hinglish.wav,Doddanekundi,phone,hinglish,Doddanekundi,दोधाने कुंडी इंडॉस्टरल एरिया में कंपनी है,72267.66620000126,,False,False,False,False
+whisper_large_v3,29_kengeri-upanagara_noisy_hindi.wav,Kengeri Upanagara,noisy,hindi,Kengeri Upanagara,मैं केनगेरी उपनागरा में रहता हूँ,70908.15520001343,,False,False,True,True
+whisper_large_v3,30_thalaghattapura_quiet_hinglish.wav,Thalaghattapura,quiet,hinglish,Thalaghattapura,ठाला घटा पुरा रेलवे स्टेशन खुल गया है,68974.4337000011,,False,False,False,False

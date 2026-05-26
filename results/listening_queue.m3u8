@@ -1,0 +1,61 @@
+#EXTM3U
+#EXTINF:4,01 Koramangala [quiet/hinglish]
+../audio/raw/01_koramangala_quiet_hinglish.wav
+#EXTINF:5,02 Indiranagar [noisy/hinglish]
+../audio/raw/02_indiranagar_noisy_hinglish.wav
+#EXTINF:4,03 Whitefield [phone/hinglish]
+../audio/raw/03_whitefield_phone_hinglish.wav
+#EXTINF:4,04 Electronic City [quiet/hindi]
+../audio/raw/04_electronic-city_quiet_hindi.wav
+#EXTINF:5,05 Marathahalli [rushed/hinglish]
+../audio/raw/05_marathahalli_rushed_hinglish.wav
+#EXTINF:5,06 Jayanagar [noisy/kannada]
+../audio/raw/06_jayanagar_noisy_kannada.wav
+#EXTINF:6,07 Rajajinagar [quiet/hinglish]
+../audio/raw/07_rajajinagar_quiet_hinglish.wav
+#EXTINF:5,08 Hebbal [phone/hindi]
+../audio/raw/08_hebbal_phone_hindi.wav
+#EXTINF:4,09 Yelahanka [whisper/hinglish]
+../audio/raw/09_yelahanka_whisper_hinglish.wav
+#EXTINF:4,10 Banashankari [quiet/kannada]
+../audio/raw/10_banashankari_quiet_kannada.wav
+#EXTINF:4,11 HSR Layout [noisy/hinglish]
+../audio/raw/11_hsr-layout_noisy_hinglish.wav
+#EXTINF:5,12 BTM Layout [phone/hinglish]
+../audio/raw/12_btm-layout_phone_hinglish.wav
+#EXTINF:4,13 Majestic [rushed/hindi]
+../audio/raw/13_majestic_rushed_hindi.wav
+#EXTINF:5,14 Silk Board [noisy/hinglish]
+../audio/raw/14_silk-board_noisy_hinglish.wav
+#EXTINF:4,15 Bellandur [quiet/hinglish]
+../audio/raw/15_bellandur_quiet_hinglish.wav
+#EXTINF:5,16 Sarjapur [phone/hindi]
+../audio/raw/16_sarjapur_phone_hindi.wav
+#EXTINF:5,17 Bommanahalli [quiet/kannada]
+../audio/raw/17_bommanahalli_quiet_kannada.wav
+#EXTINF:5,18 KR Puram [noisy/hinglish]
+../audio/raw/18_kr-puram_noisy_hinglish.wav
+#EXTINF:4,19 Peenya [quiet/hindi]
+../audio/raw/19_peenya_quiet_hindi.wav
+#EXTINF:4,20 Yeshwanthpur [phone/hinglish]
+../audio/raw/20_yeshwanthpur_phone_hinglish.wav
+#EXTINF:5,21 Byatarayanapura [quiet/hinglish]
+../audio/raw/21_byatarayanapura_quiet_hinglish.wav
+#EXTINF:5,22 Kadugondanahalli [noisy/hindi]
+../audio/raw/22_kadugondanahalli_noisy_hindi.wav
+#EXTINF:7,23 Hesaraghatta [quiet/kannada]
+../audio/raw/23_hesaraghatta_quiet_kannada.wav
+#EXTINF:5,24 Chikkabanavara [phone/hinglish]
+../audio/raw/24_chikkabanavara_phone_hinglish.wav
+#EXTINF:4,25 Rajarajeshwarinagar [whisper/hinglish]
+../audio/raw/25_rajarajeshwarinagar_whisper_hinglish.wav
+#EXTINF:5,26 Kothanur Dinne [noisy/hindi]
+../audio/raw/26_kothanur-dinne_noisy_hindi.wav
+#EXTINF:4,27 Thanisandra [rushed/hinglish]
+../audio/raw/27_thanisandra_rushed_hinglish.wav
+#EXTINF:5,28 Doddanekundi [phone/hinglish]
+../audio/raw/28_doddanekundi_phone_hinglish.wav
+#EXTINF:5,29 Kengeri Upanagara [noisy/hindi]
+../audio/raw/29_kengeri-upanagara_noisy_hindi.wav
+#EXTINF:6,30 Thalaghattapura [quiet/hinglish]
+../audio/raw/30_thalaghattapura_quiet_hinglish.wav

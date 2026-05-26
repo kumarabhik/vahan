@@ -1,0 +1,11 @@
+manifest_order,batch,file,locality,condition,manifest_language,source_order,source_name,duration_s,audio_status,audio_path,current_ground_truth,canonical_locality,import_notes,heard_transcript,language_confirmed,needs_manifest_edit,review_notes
+1,1,01_koramangala_quiet_hinglish.wav,Koramangala,quiet,hinglish,1,Recording.m4a,4.267,ok,audio\raw\01_koramangala_quiet_hinglish.wav,,Koramangala,Initial recording sequence starts with planned row 01.,,,,
+2,1,02_indiranagar_noisy_hinglish.wav,Indiranagar,noisy,hinglish,2,Recording (2).m4a,5.184,ok,audio\raw\02_indiranagar_noisy_hinglish.wav,,Indiranagar,,,,,
+3,1,03_whitefield_phone_hinglish.wav,Whitefield,phone,hinglish,3,Recording (3).m4a,4.267,ok,audio\raw\03_whitefield_phone_hinglish.wav,,Whitefield,,,,,
+4,1,04_electronic-city_quiet_hindi.wav,Electronic City,quiet,hindi,4,Recording (4).m4a,3.883,ok,audio\raw\04_electronic-city_quiet_hindi.wav,,Electronic City,,,,,
+5,1,05_marathahalli_rushed_hinglish.wav,Marathahalli,rushed,hinglish,5,Recording (5).m4a,5.013,ok,audio\raw\05_marathahalli_rushed_hinglish.wav,,Marathahalli,,,,,
+6,1,06_jayanagar_noisy_kannada.wav,Jayanagar,noisy,kannada,6,Recording (6).m4a,4.587,ok,audio\raw\06_jayanagar_noisy_kannada.wav,,Jayanagar,Speaker used Hinglish or Hindi for some planned Kannada rows; filename is preserved.,,,,
+7,1,07_rajajinagar_quiet_hinglish.wav,Rajajinagar,quiet,hinglish,7,Recording (7).m4a,5.717,ok,audio\raw\07_rajajinagar_quiet_hinglish.wav,,Rajajinagar,,,,,
+8,1,08_hebbal_phone_hindi.wav,Hebbal,phone,hindi,31,Recording (31).m4a,5.099,ok,audio\raw\08_hebbal_phone_hindi.wav,,Hebbal,Later backfill for planned row 08.,,,,
+9,1,09_yelahanka_whisper_hinglish.wav,Yelahanka,whisper,hinglish,8,Recording (8).m4a,4.309,ok,audio\raw\09_yelahanka_whisper_hinglish.wav,,Yelahanka,Planned row 08 Hebbal was skipped in the first pass.,,,,
+10,1,10_banashankari_quiet_kannada.wav,Banashankari,quiet,kannada,9,Recording (9).m4a,3.669,ok,audio\raw\10_banashankari_quiet_kannada.wav,,Banashankari,Speaker may have used Hinglish or Hindi; update manifest language later if needed.,,,,

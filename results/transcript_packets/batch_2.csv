@@ -1,0 +1,11 @@
+manifest_order,batch,file,locality,condition,manifest_language,source_order,source_name,duration_s,audio_status,audio_path,current_ground_truth,canonical_locality,import_notes,heard_transcript,language_confirmed,needs_manifest_edit,review_notes
+11,2,11_hsr-layout_noisy_hinglish.wav,HSR Layout,noisy,hinglish,10,Recording (10).m4a,3.797,ok,audio\raw\11_hsr-layout_noisy_hinglish.wav,,HSR Layout,,,,,
+12,2,12_btm-layout_phone_hinglish.wav,BTM Layout,phone,hinglish,11,Recording (11).m4a,4.885,ok,audio\raw\12_btm-layout_phone_hinglish.wav,,BTM Layout,,,,,
+13,2,13_majestic_rushed_hindi.wav,Majestic,rushed,hindi,12,Recording (12).m4a,3.925,ok,audio\raw\13_majestic_rushed_hindi.wav,,Majestic,,,,,
+14,2,14_silk-board_noisy_hinglish.wav,Silk Board,noisy,hinglish,13,Recording (13).m4a,5.035,ok,audio\raw\14_silk-board_noisy_hinglish.wav,,Silk Board,,,,,
+15,2,15_bellandur_quiet_hinglish.wav,Bellandur,quiet,hinglish,14,Recording (14).m4a,3.84,ok,audio\raw\15_bellandur_quiet_hinglish.wav,,Bellandur,,,,,
+16,2,16_sarjapur_phone_hindi.wav,Sarjapur,phone,hindi,15,Recording (15).m4a,4.736,ok,audio\raw\16_sarjapur_phone_hindi.wav,,Sarjapur,,,,,
+17,2,17_bommanahalli_quiet_kannada.wav,Bommanahalli,quiet,kannada,16,Recording (16).m4a,4.864,ok,audio\raw\17_bommanahalli_quiet_kannada.wav,,Bommanahalli,Speaker may have used Hinglish or Hindi; update manifest language later if needed.,,,,
+18,2,18_kr-puram_noisy_hinglish.wav,KR Puram,noisy,hinglish,17,Recording (17).m4a,5.461,ok,audio\raw\18_kr-puram_noisy_hinglish.wav,,KR Puram,,,,,
+19,2,19_peenya_quiet_hindi.wav,Peenya,quiet,hindi,18,Recording (18).m4a,3.52,ok,audio\raw\19_peenya_quiet_hindi.wav,,Peenya,,,,,
+20,2,20_yeshwanthpur_phone_hinglish.wav,Yeshwanthpur,phone,hinglish,19,Recording (19).m4a,4.48,ok,audio\raw\20_yeshwanthpur_phone_hinglish.wav,,Yeshwanthpur,,,,,

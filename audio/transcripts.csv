@@ -1,0 +1,31 @@
+file,locality,condition,language,ground_truth_transcript,ground_truth_locality_canonical
+01_koramangala_quiet_hinglish.wav,Koramangala,quiet,hinglish,,Koramangala
+02_indiranagar_noisy_hinglish.wav,Indiranagar,noisy,hinglish,,Indiranagar
+03_whitefield_phone_hinglish.wav,Whitefield,phone,hinglish,,Whitefield
+04_electronic-city_quiet_hindi.wav,Electronic City,quiet,hindi,,Electronic City
+05_marathahalli_rushed_hinglish.wav,Marathahalli,rushed,hinglish,,Marathahalli
+06_jayanagar_noisy_kannada.wav,Jayanagar,noisy,kannada,,Jayanagar
+07_rajajinagar_quiet_hinglish.wav,Rajajinagar,quiet,hinglish,,Rajajinagar
+08_hebbal_phone_hindi.wav,Hebbal,phone,hindi,,Hebbal
+09_yelahanka_whisper_hinglish.wav,Yelahanka,whisper,hinglish,,Yelahanka
+10_banashankari_quiet_kannada.wav,Banashankari,quiet,kannada,,Banashankari
+11_hsr-layout_noisy_hinglish.wav,HSR Layout,noisy,hinglish,,HSR Layout
+12_btm-layout_phone_hinglish.wav,BTM Layout,phone,hinglish,,BTM Layout
+13_majestic_rushed_hindi.wav,Majestic,rushed,hindi,,Majestic
+14_silk-board_noisy_hinglish.wav,Silk Board,noisy,hinglish,,Silk Board
+15_bellandur_quiet_hinglish.wav,Bellandur,quiet,hinglish,,Bellandur
+16_sarjapur_phone_hindi.wav,Sarjapur,phone,hindi,,Sarjapur
+17_bommanahalli_quiet_kannada.wav,Bommanahalli,quiet,kannada,,Bommanahalli
+18_kr-puram_noisy_hinglish.wav,KR Puram,noisy,hinglish,,KR Puram
+19_peenya_quiet_hindi.wav,Peenya,quiet,hindi,,Peenya
+20_yeshwanthpur_phone_hinglish.wav,Yeshwanthpur,phone,hinglish,,Yeshwanthpur
+21_byatarayanapura_quiet_hinglish.wav,Byatarayanapura,quiet,hinglish,,Byatarayanapura
+22_kadugondanahalli_noisy_hindi.wav,Kadugondanahalli,noisy,hindi,,Kadugondanahalli
+23_hesaraghatta_quiet_kannada.wav,Hesaraghatta,quiet,kannada,,Hesaraghatta
+24_chikkabanavara_phone_hinglish.wav,Chikkabanavara,phone,hinglish,,Chikkabanavara
+25_rajarajeshwarinagar_whisper_hinglish.wav,Rajarajeshwarinagar,whisper,hinglish,,Rajarajeshwarinagar
+26_kothanur-dinne_noisy_hindi.wav,Kothanur Dinne,noisy,hindi,,Kothanur Dinne
+27_thanisandra_rushed_hinglish.wav,Thanisandra,rushed,hinglish,,Thanisandra
+28_doddanekundi_phone_hinglish.wav,Doddanekundi,phone,hinglish,,Doddanekundi
+29_kengeri-upanagara_noisy_hindi.wav,Kengeri Upanagara,noisy,hindi,,Kengeri Upanagara
+30_thalaghattapura_quiet_hinglish.wav,Thalaghattapura,quiet,hinglish,,Thalaghattapura
